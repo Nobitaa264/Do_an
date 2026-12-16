@@ -1,0 +1,70 @@
+/* ======================================================
+   style.css - Giao diện tối giản trang phân tích tin tức
+   ====================================================== */
+
+html, body {
+  min-height: 100%;
+  background-color: #f8fafc;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* ── Ô nhập văn bản ── */
+#newsInput {
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  padding: 0.9rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  resize: vertical;
+}
+
+#newsInput:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+/* ── Khung kết quả ── */
+.verdict-card {
+  border: 2px solid transparent;
+}
+
+.verdict-card.verdict-real {
+  background-color: #ecfdf5;
+  border-color: #10b981;
+  color: #065f46;
+}
+
+.verdict-card.verdict-fake {
+  background-color: #fef2f2;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.verdict-icon {
+  font-size: 2.25rem;
+}
+
+.prob-bar {
+  background-color: #e2e8f0;
+  overflow: hidden;
+}
+
+/* ── Từ khóa TF-IDF ── */
+.keyword-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.keyword-score {
+  font-size: 0.75rem;
+  color: #64748b;
+  font-weight: 600;
+}

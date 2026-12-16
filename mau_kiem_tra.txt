@@ -1,0 +1,43 @@
+========================================================================
+BỘ 10 MẪU DỮ LIỆU KIỂM TRA MÔ HÌNH PHÁT HIỆN TIN TỨC GIẢ TIẾNG VIỆT
+Nguồn: Tập đánh giá (test.csv / val.csv) bộ dữ liệu ViFN V2
+(Toàn bộ 10 mẫu đều KHÔNG nằm trong tập huấn luyện train.csv)
+========================================================================
+
+------------------------------------------------------------------------
+PHẦN 1: 5 MẪU TIN THẬT (Nhãn gốc: 0 - Real News)
+------------------------------------------------------------------------
+
+[MẪU 1 - TIN THẬT] (Dự đoán thực tế: Tin thật 99.69% | Độ tin cậy: Cao)
+Do mưa lớn kéo dài, Quốc lộ 279 qua huyện Than Uyên, tỉnh Lai Châu bị đứt gãy, sụt lún khiến tuyến đường kết nối 10 tỉnh miền núi phía Bắc bị chia cắt. Theo Sở Giao thông Vận tải Lai Châu, vết sụt lún dài khoảng 50 m, sâu 30-50 cm kéo dài toàn bộ mặt đường bê tông nhựa, nguy cơ mất an toàn giao thông. Đêm qua, Sở đã cho rào chắn, cảnh báo phương tiện và lên phương án xử lý. (VnExpress)
+
+[MẪU 2 - TIN THẬT] (Dự đoán thực tế: Tin thật 99.11% | Độ tin cậy: Cao)
+Rạng sáng nay, sau trận mưa lớn kéo dài, đất đá từ trên đồi nằm bên vách đèo Tà Pứa thuộc địa bàn xã Mê Pu, huyện Đức Linh, tỉnh Bình Thuận bất ngờ đổ ập xuống đường. Nhiều khối đá nặng cả chục tấn cùng lượng lớn đất chắn ngang giữa đèo khiến phương tiện qua đây không thể di chuyển, xe từ Bảo Lộc xuống và Tánh Linh lên đều phải quay đầu. Đến 11h, giao thông qua khu vực vẫn bị gián đoạn. (VnExpress)
+
+[MẪU 3 - TIN THẬT] (Dự đoán thực tế: Tin thật 98.47% | Độ tin cậy: Cao)
+Thảm thực vật trên vịnh Hạ Long trơ trụi sau bão Yagi. Thảm thực vật xanh tốt trên các đảo ở vịnh Hạ Long bị vò nát, chuyển sang màu nâu úa sau ba tuần bão Yagi quét qua. (VnExpress)
+
+[MẪU 4 - TIN THẬT] (Dự đoán thực tế: Tin thật 97.64% | Độ tin cậy: Cao)
+Camera đo tốc độ phạt nguội trên đường Phạm Văn Bạch, nút giao Hoàng Quán Chi và ngõ 9 chính thức đi vào hoạt động. Theo đó, ô tô, xe máy lấn làn, vượt đèn đỏ, vi phạm các lỗi về trật tự an toàn giao thông tại 2 nút giao trên đường Phạm Văn Bạch, Cầu Giấy, Hà Nội sẽ bị hệ thống camera ghi lại xử phạt nguội. Tại nút giao thông thí điểm này có tất cả 12 camera giám sát giao thông. (Nguồn: VTV)
+
+[MẪU 5 - TIN THẬT] (Dự đoán thực tế: Tin thật 92.51% | Độ tin cậy: Cao)
+Trại thực nghiệm giống bị bỏ hoang gần thập kỷ bên bờ biển Hà Tĩnh. Trại nuôi thực nghiệm và sản xuất giống thủy sản Xuân Phổ được xây dựng với mục tiêu nghiên cứu, ứng dụng công nghệ sản xuất giống thủy sản và nuôi thực nghiệm các giống mới. Tuy nhiên, sau 10 năm trại này đã xuống cấp và bỏ hoang, cơ sở vật chất tiền tỷ bị bỏ hoang, cỏ cây mọc um tùm. (VTCNews)
+
+------------------------------------------------------------------------
+PHẦN 2: 5 MẪU TIN GIẢ (Nhãn gốc: 1 - Fake News)
+------------------------------------------------------------------------
+
+[MẪU 6 - TIN GIẢ] (Dự đoán thực tế: Tin giả 95.57% | Độ tin cậy: Cao)
+Chàng trai 24 tuổi chụp ảnh cưới với cụ bà 85 tuổi. Câu chuyện phía sau của hai con người không cùng máu mủ này khiến ai cũng ngậm ngùi.
+
+[MẪU 7 - TIN GIẢ] (Dự đoán thực tế: Tin giả 90.09% | Độ tin cậy: Cao)
+Mạnh Quỳnh bất ngờ tiết lộ luật ngầm 17 năm với vợ Cẩm Diệu sau khi Phi Nhung ra đi, nghe mà không ai dám tin vào sự thật. Xem dưới bình luận.
+
+[MẪU 8 - TIN GIẢ] (Dự đoán thực tế: Tin giả 88.99% | Độ tin cậy: Cao)
+Bố mất sớm, tôi đỗ đại học nhưng mẹ không có tiền nên tôi phải đạp xe 50 km đến nhà chú vay tiền nhập học nhưng chú cầm gậy đuổi thẳng. 5 năm sau tôi quay về cảm ơn chú.
+
+[MẪU 9 - TIN GIẢ] (Dự đoán thực tế: Tin giả 84.67% | Độ tin cậy: Cao)
+Cổ nhân cho rằng giữa trời và người là có thể cảm ứng tác động qua lại lẫn nhau, chính là thiên nhân cảm ứng, thiên nhân hợp nhất. Dựa vào loại cảm ứng này người xưa có thể thông qua sự biến hóa của thiên tượng mà đoán biết trước được nhân gian sắp gặp phải chuyện gì, đặc biệt trong các ghi chép lịch sử mỗi vương triều diệt vong đều có thiên tượng dị thường báo trước.
+
+[MẪU 10 - TIN GIẢ] (Dự đoán thực tế: Tin giả 94.02% | Độ tin cậy: Cao)
+Lấy làm kì lạ khi thấy chồng chôn chuối xanh và trứng xuống dưới đất nhưng cảnh tượng đằng sau khiến tất cả chết đứng. Gần đây trên một vài trang mạng xã hội đang bàn tán xôn xao về một câu chuyện khá kì lạ. Theo những thông tin được chia sẻ, người vợ sững người khi thấy chồng mang chuối xanh và trứng ra chôn xuống đất, bà quá bất ngờ và khó hiểu không biết chồng mình định làm gì.
