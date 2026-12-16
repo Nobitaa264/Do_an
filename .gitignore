@@ -61,6 +61,7 @@ $RECYCLE.BIN/
 .coverage
 htmlcov/
 
-# File nén & file tạm của Word
+# File nén & báo cáo Word (không push lên GitHub)
 *.zip
 ~$*.docx
+docs/

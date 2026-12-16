@@ -40,10 +40,8 @@ FakeNewsDetection/
 ├── tests/
 │   ├── test_pipeline.py         # Kiểm thử pipeline ML & xử lý ngoại lệ (10 tests)
 │   └── test_app.py              # Kiểm thử Flask routes & API (7 tests)
-├── docs/
-│   └── BAO_CAO_DO_AN.docx       # Báo cáo đồ án định dạng Word chuẩn mẫu môn học
-├── mau_kiem_tra.txt             # Bộ 10 mẫu tin thật/tin giả độc lập để kiểm tra nhanh
-├── main.py                      # Điểm khởi chạy ứng dụng Flask
+├── mau_kiem_tra.txt
+├── main.py
 ├── requirements.txt
 └── .gitignore
 ```
